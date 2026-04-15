@@ -1,0 +1,50 @@
+Inception,Christopher Nolan,2010,Sci-Fi,4.8
+Deep Ocean,Vlad Dimir,2002,Sci-Fi,3.8
+The Matrix,Lana Wachowski,1999,Sci-Fi,4.7
+Interstellar,Christopher Nolan,2014,Sci-Fi,4.6
+The Godfather,Francis Ford Coppola,1972,Crime,4.9
+Pulp Fiction,Quentin Tarantino,1994,Crime,4.7
+Fight Club,David Fincher,1999,Drama,4.8
+The Dark Knight,Christopher Nolan,2008,Action,4.9
+Schindler's List,Steven Spielberg,1993,History,4.9
+The Shawshank Redemption,Frank Darabont,1994,Drama,4.9
+Forrest Gump,Robert Zemeckis,1994,Drama,4.6
+Gladiator,Ridley Scott,2000,Action,4.5
+Goodfellas,Martin Scorsese,1990,Crime,4.6
+Seven,David Fincher,1995,Thriller,4.5
+The Silence of the Lambs,Jonathan Demme,1991,Horror,4.6
+Saving Private Ryan,Steven Spielberg,1998,War,4.7
+The Green Mile,Frank Darabont,1999,Drama,4.6
+Braveheart,Mel Gibson,1995,History,4.5
+The Prestige,Christopher Nolan,2006,Mystery,4.5
+Memento,Christopher Nolan,2000,Mystery,4.4
+Django Unchained,Quentin Tarantino,2012,Western,4.6
+Reservoir Dogs,Quentin Tarantino,1992,Crime,4.3
+Avatar,James Cameron,2009,Sci-Fi,4.3
+The Lion King,Roger Allers,1994,Animation,4.8
+Toy Story,John Lasseter,1995,Animation,4.3
+Jurassic Park,Steven Spielberg,1993,Sci-Fi,4.1
+Indiana Jones,Steven Spielberg,1981,Adventure,4.4
+Alien,Ridley Scott,1979,Horror,4.3
+A Clockwork Orange,Stanley Kubrick,1971,Drama,4.1
+Full Metal Jacket,Stanley Kubrick,1987,War,4.2
+The Shining,Stanley Kubrick,1980,Horror,4.4
+Apocalypse Now,Francis Ford Coppola,1979,War,4.4
+Taxi Driver,Martin Scorsese,1976,Drama,4.3
+Scarface,Brian De Palma,1983,Crime,4.2
+Rocky,John G. Avildsen,1976,Drama,4.1
+Casablanca,Michael Curtiz,1942,Romance,4.5
+Back to the Future,Robert Zemeckis,1985,Sci-Fi,4.4
+2001: A Space Odyssey,Stanley Kubrick,1968,Sci-Fi,4.3
+Gone with the Wind,Victor Fleming,1939,Romance,4.3
+The Great Escape,John Sturges,1963,War,4.2
+The Pianist,Roman Polanski,2002,Drama,4.5
+City of God,Fernando Meirelles,2002,Crime,4.4
+The Usual Suspects,Bryan Singer,1995,Thriller,4.3
+Léon: The Professional,Luc Besson,1994,Crime,4.5
+Good Will Hunting,Gus Van Sant,1997,Drama,4.4
+The Departed,Martin Scorsese,2006,Crime,4.6
+American History X,Tony Kaye,1998,Drama,4.4
+Requiem for a Dream,Darren Aronofsky,2000,Drama,4.3
+The Sixth Sense,M. Night Shyamalan,1999,Thriller,4.4
+Eternal Sunshine of the Spotless Mind,Michel Gondry,2004,Romance,4.3

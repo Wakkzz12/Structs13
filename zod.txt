@@ -1,0 +1,7 @@
+Cancer,Virgo
+Leo,leo,LEO,lEo
+Leo,Virgo,Aries,Pisces,Scorpio
+Leo,Cat
+Rain,Leo
+Aries,Taurus,Gemini,Cancer,Leo,Virgo,Libra,Scorpio,Sagittarius,Capricorn,Aquarius,Pisces
+Aries,Taurus
